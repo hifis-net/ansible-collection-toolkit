@@ -45,6 +45,7 @@
         state: "present"
         mode: "0644"
         enabled: true
+      register: "__zammad_repo"
 
     - name: "Update apt cache"
       become: true
@@ -58,6 +59,10 @@
     name: "zammad={{ zammad_version }}*"
     state: "present"
     force: true
+  register: "__zammad_install"
+  failed_when:
+    - "__zammad_install is failed"
+    - "not (ansible_check_mode and __zammad_repo.changed and 'no available installation candidate' in (__zammad_install.msg | default('')))"
   when: "not __zammad_is_initial_dry_run"
   notify:
     - "Set Elasticsearch server address"
