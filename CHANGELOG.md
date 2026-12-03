@@ -22,6 +22,7 @@
 **Merged pull requests:**
 
 - ci: do not check out the repository in the labeler workflow [\#699](https://github.com/hifis-net/ansible-collection-toolkit/pull/699) ([Normo](https://github.com/Normo))
+- Prepare release v7.2.0 [\#698](https://github.com/hifis-net/ansible-collection-toolkit/pull/698) ([Normo](https://github.com/Normo))
 - build\(deps-dev\): bump molecule from 26.11.0 to 26.11.1 [\#695](https://github.com/hifis-net/ansible-collection-toolkit/pull/695) ([dependabot[bot]](https://github.com/apps/dependabot))
 - build\(deps-dev\): bump antsibull-nox from 1.10.0 to 1.11.1 [\#694](https://github.com/hifis-net/ansible-collection-toolkit/pull/694) ([dependabot[bot]](https://github.com/apps/dependabot))
 - build\(deps-dev\): bump ansible-lint from 26.11.0 to 26.11.1 [\#693](https://github.com/hifis-net/ansible-collection-toolkit/pull/693) ([dependabot[bot]](https://github.com/apps/dependabot))
