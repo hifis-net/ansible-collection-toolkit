@@ -1,5 +1,35 @@
 # Changelog
 
+## [v7.2.0](https://github.com/hifis-net/ansible-collection-toolkit/tree/v7.2.0) (2026-12-03)
+
+[Full Changelog](https://github.com/hifis-net/ansible-collection-toolkit/compare/v7.1.0...v7.2.0)
+
+**Implemented enhancements:**
+
+- zammad: do not fail in check mode when the repository changes [\#697](https://github.com/hifis-net/ansible-collection-toolkit/pull/697) [[zammad](https://github.com/hifis-net/ansible-collection-toolkit/labels/zammad)] ([Normo](https://github.com/Normo))
+- zammad: add support for initial dry-run [\#688](https://github.com/hifis-net/ansible-collection-toolkit/pull/688) [[zammad](https://github.com/hifis-net/ansible-collection-toolkit/labels/zammad)] ([Normo](https://github.com/Normo))
+- Add generic docker\_compose role [\#687](https://github.com/hifis-net/ansible-collection-toolkit/pull/687) ([tobiashuste](https://github.com/tobiashuste))
+- ci: align and cleanup molecule test sequences [\#680](https://github.com/hifis-net/ansible-collection-toolkit/pull/680) [[unattended_upgrades](https://github.com/hifis-net/ansible-collection-toolkit/labels/unattended_upgrades)] [[zammad](https://github.com/hifis-net/ansible-collection-toolkit/labels/zammad)] [[ssh_keys](https://github.com/hifis-net/ansible-collection-toolkit/labels/ssh_keys)] [[gitlab_runner](https://github.com/hifis-net/ansible-collection-toolkit/labels/gitlab_runner)] [[keepalived](https://github.com/hifis-net/ansible-collection-toolkit/labels/keepalived)] [[haproxy](https://github.com/hifis-net/ansible-collection-toolkit/labels/haproxy)] [[netplan](https://github.com/hifis-net/ansible-collection-toolkit/labels/netplan)] [[gitlab](https://github.com/hifis-net/ansible-collection-toolkit/labels/gitlab)] [[docker_compose](https://github.com/hifis-net/ansible-collection-toolkit/labels/docker_compose)] ([Normo](https://github.com/Normo))
+
+**Fixed bugs:**
+
+- zammad: check mode fails when the release channel changes on a host with Zammad already installed [\#696](https://github.com/hifis-net/ansible-collection-toolkit/issues/696)
+
+**Closed issues:**
+
+- Add generic docker\_compose role [\#686](https://github.com/hifis-net/ansible-collection-toolkit/issues/686)
+
+**Merged pull requests:**
+
+- ci: do not check out the repository in the labeler workflow [\#699](https://github.com/hifis-net/ansible-collection-toolkit/pull/699) ([Normo](https://github.com/Normo))
+- build\(deps-dev\): bump molecule from 26.11.0 to 26.11.1 [\#695](https://github.com/hifis-net/ansible-collection-toolkit/pull/695) ([dependabot[bot]](https://github.com/apps/dependabot))
+- build\(deps-dev\): bump antsibull-nox from 1.10.0 to 1.11.1 [\#694](https://github.com/hifis-net/ansible-collection-toolkit/pull/694) ([dependabot[bot]](https://github.com/apps/dependabot))
+- build\(deps-dev\): bump ansible-lint from 26.11.0 to 26.11.1 [\#693](https://github.com/hifis-net/ansible-collection-toolkit/pull/693) ([dependabot[bot]](https://github.com/apps/dependabot))
+- build\(deps\): bump ansible-community/antsibull-nox from 1.10.0 to 1.11.1 [\#692](https://github.com/hifis-net/ansible-collection-toolkit/pull/692) ([dependabot[bot]](https://github.com/apps/dependabot))
+- build\(deps\): bump ansible/ansible-lint from 26.11.0 to 26.11.1 [\#689](https://github.com/hifis-net/ansible-collection-toolkit/pull/689) ([dependabot[bot]](https://github.com/apps/dependabot))
+- build\(deps\): bump ansible from 14.6.0 to 15.0.0 [\#685](https://github.com/hifis-net/ansible-collection-toolkit/pull/685) ([dependabot[bot]](https://github.com/apps/dependabot))
+- build\(deps\): bump wcmatch from 10.1 to 11.2 [\#684](https://github.com/hifis-net/ansible-collection-toolkit/pull/684) ([dependabot[bot]](https://github.com/apps/dependabot))
+
 ## [v7.1.0](https://github.com/hifis-net/ansible-collection-toolkit/tree/v7.1.0) (2026-11-20)
 
 [Full Changelog](https://github.com/hifis-net/ansible-collection-toolkit/compare/v7.0.1...v7.1.0)

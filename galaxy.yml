@@ -5,7 +5,7 @@
 
 namespace: 'hifis'
 name: 'toolkit'
-version: '7.1.0'
+version: '7.2.0'
 readme: 'README.md'
 authors:
   - 'HIFIS Software Services <support@hifis.net>'
@@ -29,6 +29,7 @@ repository: 'https://github.com/hifis-net/ansible-collection-toolkit'
 homepage: 'https://hifis.net/services/software-overview.html'
 issues: 'https://github.com/hifis-net/ansible-collection-toolkit/issues'
 build_ignore:
+  - '.ansible-lint'
   - '.editorconfig'
   - '.github'
   - '.github_changelog_generator'
