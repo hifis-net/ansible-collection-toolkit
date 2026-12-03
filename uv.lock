@@ -145,7 +145,7 @@ wheels = [
 
 [[package]]
 name = "antsibull-nox"
-version = "1.10.0"
+version = "1.11.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "antsibull-fileutils" },
@@ -155,9 +155,9 @@ dependencies = [
     { name = "pyyaml" },
     { name = "semantic-version" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/39/d5/befdc81b5b4d3cf58633e51cad9712603e33a18d37c4fca4aa0fd511dbfd/antsibull_nox-1.10.0.tar.gz", hash = "sha256:8483275210865771696372ecdce90025c90f93c095fe6f897b9ad9ce88803b91", size = 287572, upload-time = "2026-10-26T19:37:55.059Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/cc/59/cd1cfc0532e6d95caf34e9288ccd2057d7674a8ed8fa7f3745406b82a590/antsibull_nox-1.11.1.tar.gz", hash = "sha256:6f1f49115936fe414cdfdb7afdd9375397dbd38180ab21361d02ef5dd457efb2", size = 293532, upload-time = "2026-11-25T20:44:23.826Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/a9/e7/f0c5b10c9f7eba435fbe149fa286770dd1c5a69883b97b25bd919fa483e9/antsibull_nox-1.10.0-py3-none-any.whl", hash = "sha256:2f09059aafff237b8d6f9511a9562925e91ec946cdb2f21805419f5d0be10ae7", size = 218135, upload-time = "2026-10-26T19:37:53.299Z" },
+    { url = "https://files.pythonhosted.org/packages/f9/2c/8592dd2150c2f9a4f10ae8bab55bf7ea2ec4b819ebb1eb000526c80d6e12/antsibull_nox-1.11.1-py3-none-any.whl", hash = "sha256:93c972d476a2f442110262fffafbd0c7cb300f379ddeb61c5e17591f3492613c", size = 221195, upload-time = "2026-11-25T20:44:20.704Z" },
 ]
 
 [[package]]
