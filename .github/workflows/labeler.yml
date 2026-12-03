@@ -22,9 +22,6 @@ jobs:
       contents: "read"
       pull-requests: "write"
     steps:
-      - name: "Check out the codebase."
-        uses: "actions/checkout@v7"
-
       - uses: "actions/labeler@v7.0.0"
         with:
           repo-token: "${{ secrets.GITHUB_TOKEN }}"
