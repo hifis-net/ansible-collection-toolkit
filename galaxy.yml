@@ -29,6 +29,7 @@ repository: 'https://github.com/hifis-net/ansible-collection-toolkit'
 homepage: 'https://hifis.net/services/software-overview.html'
 issues: 'https://github.com/hifis-net/ansible-collection-toolkit/issues'
 build_ignore:
+  - '.ansible-lint'
   - '.editorconfig'
   - '.github'
   - '.github_changelog_generator'

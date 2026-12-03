@@ -11,3 +11,6 @@ skip_list:
   - 'var-naming[no-role-prefix]'
 enable_list:
   - 'role-argument-spec'
+# Workaround until ansible-lint's meta-runtime rule knows about ansible-core >= 2.20
+supported_ansible_also:
+  - "2.20"
