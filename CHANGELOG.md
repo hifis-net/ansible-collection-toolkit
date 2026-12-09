@@ -1,5 +1,21 @@
 # Changelog
 
+## [v7.3.0](https://github.com/hifis-net/ansible-collection-toolkit/tree/v7.3.0) (2026-12-11)
+
+[Full Changelog](https://github.com/hifis-net/ansible-collection-toolkit/compare/v7.2.0...v7.3.0)
+
+**Implemented enhancements:**
+
+- Allow setting custom values for APT::Periodic::Unattended-Upgrade [\#705](https://github.com/hifis-net/ansible-collection-toolkit/issues/705)
+- gitlab-runner: Bump fleeting-plugin-openstack to v0.34.0 [\#702](https://github.com/hifis-net/ansible-collection-toolkit/pull/702) [[gitlab_runner](https://github.com/hifis-net/ansible-collection-toolkit/labels/gitlab_runner)] ([Normo](https://github.com/Normo))
+
+**Merged pull requests:**
+
+- unattended-upgrades: implement variable to customize APT::Periodic::Unattended-Upgrade [\#706](https://github.com/hifis-net/ansible-collection-toolkit/pull/706) [[unattended_upgrades](https://github.com/hifis-net/ansible-collection-toolkit/labels/unattended_upgrades)] ([messner-hdm](https://github.com/messner-hdm))
+- build\(deps-dev\): bump molecule from 26.11.1 to 26.12.0 [\#704](https://github.com/hifis-net/ansible-collection-toolkit/pull/704) ([dependabot[bot]](https://github.com/apps/dependabot))
+- build\(deps\): bump ansible from 15.0.0 to 15.1.0 [\#703](https://github.com/hifis-net/ansible-collection-toolkit/pull/703) ([dependabot[bot]](https://github.com/apps/dependabot))
+- build\(deps\): bump filelock from 4.2.1 to 4.3.0 [\#701](https://github.com/hifis-net/ansible-collection-toolkit/pull/701) ([dependabot[bot]](https://github.com/apps/dependabot))
+
 ## [v7.2.0](https://github.com/hifis-net/ansible-collection-toolkit/tree/v7.2.0) (2026-12-03)
 
 [Full Changelog](https://github.com/hifis-net/ansible-collection-toolkit/compare/v7.1.0...v7.2.0)
