@@ -115,16 +115,16 @@ upgrade. You may optionally define a specific time for rebooting (`unattended_au
   * Description: Run unattended-upgrade every n-days (0=disable). Also accepts the suffixes `s`, `m`, `h` or `d` (e.g. `6h`), or `always` to run on every job run, which can be combined with the systemd timer overrides.
 * `unattended_update_package_list`:
   * Default: `1`
-  * Description: Do "apt-get update" automatically every n-days (0=disable).
+  * Description: Do "apt-get update" automatically every n-days (0=disable). Also accepts the suffixes `s`, `m`, `h` or `d` (e.g. `6h`), or `always`.
 * `unattended_download_upgradeable`:
   * Default: `0`
-  * Description: Do "apt-get upgrade --download-only" every n-days (0=disable).
+  * Description: Do "apt-get upgrade --download-only" every n-days (0=disable). Also accepts the suffixes `s`, `m`, `h` or `d` (e.g. `6h`), or `always`.
 * `unattended_autoclean_interval`:
   * Default: `7`
-  * Description: Do "apt-get autoclean" every n-days (0=disable).
+  * Description: Do "apt-get autoclean" every n-days (0=disable). Also accepts the suffixes `s`, `m`, `h` or `d` (e.g. `6h`), or `always`.
 * `unattended_clean_interval`:
   * Default: `0`
-  * Description: Do "apt-get clean" every n-days (0=disable).
+  * Description: Do "apt-get clean" every n-days (0=disable). Also accepts the suffixes `s`, `m`, `h` or `d` (e.g. `6h`), or `always`.
 * `unattended_random_sleep`:
   * Default: `1800` (30 minutes)
   * Description: Define maximum for a random interval in seconds after which the apt job starts (only for systems without systemd).
