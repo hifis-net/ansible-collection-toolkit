@@ -114,6 +114,11 @@ unattended_syslog_enable: false
 # - Do "apt-get update" automatically every n-days (0=disable)
 unattended_update_package_list: 1
 
+# APT::Periodic::Unattended-Upgrade "1";
+# - Run unattended-upgrade every n-days (0=disable). Also accepts suffixes
+#   s, m, h, d (e.g. "6h") or "always" to run on every job run
+unattended_upgrade_interval: 1
+
 # APT::Periodic::Download-Upgradeable-Packages "0";
 # - Do "apt-get upgrade --download-only" every n-days (0=disable)
 # unattended_download_upgradeable: 0

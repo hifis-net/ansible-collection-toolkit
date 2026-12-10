@@ -110,6 +110,9 @@ upgrade. You may optionally define a specific time for rebooting (`unattended_au
       * `1`: progress report
       * `2`: + command outputs
       * `3`: + trace on
+* `unattended_upgrade_interval`:
+  * Default: `1`
+  * Description: Run unattended-upgrade every n-days (0=disable). Also accepts the suffixes `s`, `m`, `h` or `d` (e.g. `6h`), or `always` to run on every job run, which can be combined with the systemd timer overrides.
 * `unattended_update_package_list`:
   * Default: `1`
   * Description: Do "apt-get update" automatically every n-days (0=disable).
