@@ -11,6 +11,7 @@
 
 **Merged pull requests:**
 
+- Prepare release version 7.3.0 [\#707](https://github.com/hifis-net/ansible-collection-toolkit/pull/707) ([Normo](https://github.com/Normo))
 - unattended-upgrades: implement variable to customize APT::Periodic::Unattended-Upgrade [\#706](https://github.com/hifis-net/ansible-collection-toolkit/pull/706) [[unattended_upgrades](https://github.com/hifis-net/ansible-collection-toolkit/labels/unattended_upgrades)] ([messner-hdm](https://github.com/messner-hdm))
 - build\(deps-dev\): bump molecule from 26.11.1 to 26.12.0 [\#704](https://github.com/hifis-net/ansible-collection-toolkit/pull/704) ([dependabot[bot]](https://github.com/apps/dependabot))
 - build\(deps\): bump ansible from 15.0.0 to 15.1.0 [\#703](https://github.com/hifis-net/ansible-collection-toolkit/pull/703) ([dependabot[bot]](https://github.com/apps/dependabot))
