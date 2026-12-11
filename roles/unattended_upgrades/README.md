@@ -110,6 +110,9 @@ upgrade. You may optionally define a specific time for rebooting (`unattended_au
       * `1`: progress report
       * `2`: + command outputs
       * `3`: + trace on
+* `unattended_upgrade_interval`:
+  * Default: `1`
+  * Description: Run unattended-upgrade every n-days (0=disable). See [Interval values](#interval-values).
 * `unattended_update_package_list`:
   * Default: `1`
   * Description: Do "apt-get update" automatically every n-days (0=disable).
@@ -178,6 +181,23 @@ installed by accident. The same goes for upgrading your installation from `oldst
 change this in your origin patterns, you may not receive the security updates for your newer distro release. With
 `${distro_codename}`, both cases can never happen.
 
+## Interval values
+
+The `APT::Periodic` interval variables (`unattended_upgrade_interval`,
+`unattended_update_package_list`, `unattended_download_upgradeable`,
+`unattended_autoclean_interval` and `unattended_clean_interval`) take a whole
+number of days, with `0` disabling the respective action.
+
+apt also accepts suffixes such as `s`, `m`, `h` or `d` (e.g. `6h`), but they do
+not increase the frequency: the intervals are evaluated with a granularity of
+one day, so `6h` behaves like `1` (see [Debian #1051268](https://bugs.debian.org/1051268)).
+Suffixes are therefore only useful for whole days (`2d`, `3d`).
+
+To run an action more than once per day, set the value to `always` and control
+the actual frequency with the [systemd timers](#systemd-timers). Note that
+`always` alone changes nothing, because the default `apt-daily-upgrade.timer`
+fires only once per day.
+
 ## Systemd timers
 
 Documentation for systemd/Timers: <https://wiki.archlinux.org/title/systemd/Timers>
@@ -212,6 +232,31 @@ unattended_apt_daily_randomizeddelaysec: "60m"
 unattended_apt_daily_upgrade_oncalendar: "*-*-* 4:00"
 unattended_apt_daily_upgrade_randomizeddelaysec: "90m"
 ```
+
+### Multiple runs per day
+
+* Update package lists hourly
+* Install updates hourly with a small random delay
+
+```yaml
+unattended_systemd_timer_override: true
+
+# APT::Periodic
+unattended_upgrade_interval: "always"
+unattended_update_package_list: "always"
+
+# apt-daily timer
+unattended_apt_daily_oncalendar: "*-*-* *:00"
+unattended_apt_daily_randomizeddelaysec: "5m"
+
+# apt-daily-upgrade timer
+unattended_apt_daily_upgrade_oncalendar: "*-*-* *:00"
+unattended_apt_daily_upgrade_randomizeddelaysec: "5m"
+```
+
+_Note:_ Both `unattended_upgrade_interval` and `unattended_update_package_list`
+must be set to `always`; otherwise apt still limits the update and upgrade
+actions to one run per day.
 
 ## Role Usage Examples
 

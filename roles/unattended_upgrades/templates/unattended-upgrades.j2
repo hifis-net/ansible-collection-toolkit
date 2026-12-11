@@ -14,7 +14,7 @@ SPDX-License-Identifier: GPL-2.0-or-later
 
 // Overrides for `20auto-upgrades`. //////////////////////////////////////////
 
-APT::Periodic::Unattended-Upgrade "1";
+APT::Periodic::Unattended-Upgrade "{{ unattended_upgrade_interval }}";
 {% if unattended_update_package_list is defined %}
 
 APT::Periodic::Update-Package-Lists "{{unattended_update_package_list}}";

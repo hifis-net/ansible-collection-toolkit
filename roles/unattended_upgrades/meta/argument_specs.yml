@@ -161,31 +161,43 @@ argument_specs:
           - "Requires unattended_syslog_enable to be true."
         type: "str"
         required: false
+      unattended_upgrade_interval:
+        description:
+          - "Run unattended-upgrade every n-days."
+          - "Set to '0' to disable, or to 'always' to run on every execution of the systemd timer."
+          - "apt evaluates intervals with one-day granularity, so sub-day values like '6h' do not increase the frequency, see Debian #1051268."
+        type: "str"
+        default: "1"
+        required: false
       unattended_update_package_list:
         description:
           - "Do 'apt-get update' automatically every n-days."
-          - "Set to 0 to disable."
-        type: "int"
-        default: 1
+          - "Set to '0' to disable, or to 'always' to run on every execution of the systemd timer."
+          - "apt evaluates intervals with one-day granularity, so sub-day values like '6h' do not increase the frequency."
+        type: "str"
+        default: "1"
         required: false
       unattended_download_upgradeable:
         description:
           - "Do 'apt-get upgrade --download-only' every n-days."
-          - "Set to 0 to disable."
-        type: "int"
+          - "Set to '0' to disable, or to 'always' to run on every execution of the systemd timer."
+          - "apt evaluates intervals with one-day granularity, so sub-day values like '6h' do not increase the frequency."
+        type: "str"
         required: false
       unattended_autoclean_interval:
         description:
           - "Do 'apt-get autoclean' every n-days."
-          - "Set to 0 to disable."
-        type: "int"
-        default: 7
+          - "Set to '0' to disable, or to 'always' to run on every execution of the systemd timer."
+          - "apt evaluates intervals with one-day granularity, so sub-day values like '6h' do not increase the frequency."
+        type: "str"
+        default: "7"
         required: false
       unattended_clean_interval:
         description:
           - "Do 'apt-get clean' every n-days."
-          - "Set to 0 to disable."
-        type: "int"
+          - "Set to '0' to disable, or to 'always' to run on every execution of the systemd timer."
+          - "apt evaluates intervals with one-day granularity, so sub-day values like '6h' do not increase the frequency."
+        type: "str"
         required: false
       unattended_verbose:
         description:
