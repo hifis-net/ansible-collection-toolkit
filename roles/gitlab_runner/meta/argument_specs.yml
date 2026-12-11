@@ -251,7 +251,7 @@ argument_specs:
           - "Version of the OpenStack fleeting plugin to install."
           - "Only used when at least one runner uses the 'docker-autoscaler' executor."
         type: "str"
-        default: "v0.33.0"
+        default: "v0.34.0"
         required: false
       gitlab_runner_autoscaler_binary_version:
         description:
@@ -264,13 +264,13 @@ argument_specs:
         description:
           - "The URL the OpenStack fleeting plugin archive is downloaded from."
         type: "str"
-        default: "https://github.com/sardinasystems/fleeting-plugin-openstack/releases/download/{{ gitlab_runner_autoscaler_plugin_version }}/fleeting-plugin-openstack_{{ gitlab_runner_autoscaler_binary_version }}_linux_amd64.tar.gz"
+        default: "https://gitlab.com/alasca.cloud/ice-picks/fleeting-plugin-openstack/-/releases/{{ gitlab_runner_autoscaler_plugin_version }}/downloads/fleeting-plugin-openstack_{{ gitlab_runner_autoscaler_binary_version }}_linux_amd64.tar.gz"
         required: false
       gitlab_runner_autoscaler_plugin_checksumfile:
         description:
           - "The URL of the checksum file corresponding to the fleeting plugin archive."
         type: "str"
-        default: "https://github.com/sardinasystems/fleeting-plugin-openstack/releases/download/{{ gitlab_runner_autoscaler_plugin_version }}/fleeting-plugin-openstack_{{ gitlab_runner_autoscaler_binary_version }}_sha512-checksums.txt"
+        default: "https://gitlab.com/alasca.cloud/ice-picks/fleeting-plugin-openstack/-/releases/{{ gitlab_runner_autoscaler_plugin_version }}/downloads/fleeting-plugin-openstack_{{ gitlab_runner_autoscaler_binary_version }}_sha512-checksums.txt"
         required: false
       gitlab_runner_autoscaler_openstack_auth_url:
         description:

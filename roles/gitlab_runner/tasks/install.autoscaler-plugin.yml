@@ -30,12 +30,33 @@
       check_mode: false
       changed_when: false
 
+    # ansible.builtin.get_url uses urllib's default redirect handling, which does
+    # not follow HTTP 308 redirects with Python < 3.11. GitLab.com returns such a
+    # redirect for release asset downloads, so resolve the redirect chain first.
+    # NOTE: Can be removed once all supported platforms ship Python >= 3.11
+    # (i.e. when Ubuntu 22.04 support is dropped).
+    - name: "Resolve URL of the fleeting plugin archive"
+      ansible.builtin.uri:
+        url: "{{ gitlab_runner_autoscaler_plugin_url }}"
+        method: "HEAD"
+        follow_redirects: "all"
+      register: "__fleeting_plugin_archive_url"
+      check_mode: false
+
+    - name: "Resolve URL of the fleeting plugin checksum file"
+      ansible.builtin.uri:
+        url: "{{ gitlab_runner_autoscaler_plugin_checksumfile }}"
+        method: "HEAD"
+        follow_redirects: "all"
+      register: "__fleeting_plugin_checksum_url"
+      check_mode: false
+
     - name: "Download fleeting-plugin-openstack"
       become: true
       ansible.builtin.get_url:
-        url: "{{ gitlab_runner_autoscaler_plugin_url }}"
+        url: "{{ __fleeting_plugin_archive_url.url }}"
         dest: "{{ (__tempdir_fleeting_plugin.path, 'fleeting-plugin-openstack.tar.gz') | path_join }}"
-        checksum: "sha512:{{ gitlab_runner_autoscaler_plugin_checksumfile }}"
+        checksum: "sha512:{{ __fleeting_plugin_checksum_url.url }}"
         owner: "root"
         group: "root"
         mode: "0600"
