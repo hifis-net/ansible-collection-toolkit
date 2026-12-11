@@ -103,7 +103,7 @@
 
     - name: "Set fact about installed GitLab version"
       ansible.builtin.set_fact:
-        __gitlab_installed_version: "{{ __gitlab_version_base64['content'] | b64decode }}"
+        __gitlab_installed_version: "{{ __gitlab_version_base64['content'] | b64decode | trim | regex_replace('-(ee|ce)$', '') }}"
       check_mode: false
 
     - name: "Wait until all previous background migrations are processed."
