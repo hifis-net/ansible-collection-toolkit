@@ -110,22 +110,25 @@ unattended_syslog_enable: false
 ### APT::Periodic configuration
 # Snatched from /usr/lib/apt/apt.systemd.daily
 
-# APT::Periodic::Update-Package-Lists "0";
-# - Do "apt-get update" automatically every n-days (0=disable)
-unattended_update_package_list: 1
-
 # APT::Periodic::Unattended-Upgrade "1";
-# - Run unattended-upgrade every n-days (0=disable). Also accepts suffixes
-#   s, m, h, d (e.g. "6h") or "always" to run on every job run
-unattended_upgrade_interval: 1
+# - Run unattended-upgrade every n-days (0=disable) or "always" to run on
+#   every timer execution
+# - apt evaluates intervals with one-day granularity (see README)
+unattended_upgrade_interval: "1"
+
+# APT::Periodic::Update-Package-Lists "0";
+# - Do "apt-get update" automatically every n-days (0=disable) or "always" to run on
+#   every timer execution
+# - apt evaluates intervals with one-day granularity (see README)
+unattended_update_package_list: "1"
 
 # APT::Periodic::Download-Upgradeable-Packages "0";
 # - Do "apt-get upgrade --download-only" every n-days (0=disable)
-# unattended_download_upgradeable: 0
+# unattended_download_upgradeable: "0"
 
 # APT::Periodic::AutocleanInterval "0";
 # - Do "apt-get autoclean" every n-days (0=disable)
-unattended_autoclean_interval: 7
+unattended_autoclean_interval: "7"
 
 # APT::Periodic::CleanInterval "0";
 # - Do "apt-get clean" every n-days (0=disable)
