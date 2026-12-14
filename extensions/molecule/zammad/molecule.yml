@@ -7,7 +7,7 @@
 dependency:
   name: "galaxy"
   options:
-    requirements-file: "molecule/zammad/requirements.yml"
+    requirements-file: "extensions/molecule/zammad/requirements.yml"
 driver:
   name: "podman"
 platforms:

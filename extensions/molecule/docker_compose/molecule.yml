@@ -6,7 +6,7 @@
 dependency:
   name: "galaxy"
   options:
-    requirements-file: "molecule/docker_compose/requirements.yml"
+    requirements-file: "extensions/molecule/docker_compose/requirements.yml"
 driver:
   name: "podman"
 platforms:
