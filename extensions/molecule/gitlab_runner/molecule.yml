@@ -7,7 +7,7 @@
 dependency:
   name: "galaxy"
   options:
-    requirements-file: "molecule/gitlab_runner/requirements.yml"
+    requirements-file: "extensions/molecule/gitlab_runner/requirements.yml"
 driver:
   name: "podman"
 platforms:

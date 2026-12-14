@@ -7,7 +7,7 @@
 dependency:
   name: "galaxy"
   options:
-    requirements-file: "molecule/ssh_keys/requirements.yml"
+    requirements-file: "extensions/molecule/ssh_keys/requirements.yml"
 driver:
   name: "podman"
 platforms:
