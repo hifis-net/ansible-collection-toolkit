@@ -1,0 +1,62 @@
+# SPDX-FileCopyrightText: Helmholtz-Zentrum Dresden-Rossendorf (HZDR)
+#
+# SPDX-License-Identifier: Apache-2.0
+
+---
+- name: "Side effect"
+  hosts: "all"
+  tasks:
+    - name: "Read the original VERSION file"
+      become: true
+      ansible.builtin.slurp:
+        path: "/var/opt/gitlab/gitlab-rails/VERSION"
+      register: "__test_version_file"
+
+    - name: "Run version comparison on a simulated Enterprise Edition installation"
+      block:
+        - name: "Derive the installed GitLab version from the VERSION file"
+          ansible.builtin.set_fact:
+            __test_gitlab_version: "{{ __test_version_file['content'] | b64decode | trim }}"
+
+        - name: "Assert that the installed version is a plain version triple"
+          ansible.builtin.assert:
+            that:
+              - "__test_gitlab_version is match('^[0-9]+\\.[0-9]+\\.[0-9]+$')"
+
+        - name: "Pretend that GitLab Enterprise Edition is installed"
+          become: true
+          ansible.builtin.copy:
+            content: "{{ __test_gitlab_version }}-ee\n"
+            dest: "/var/opt/gitlab/gitlab-rails/VERSION"
+            owner: "root"
+            group: "root"
+            mode: "0644"
+
+        - name: "Run the role with a version set on the simulated EE installation"
+          ansible.builtin.include_role:
+            name: "hifis.toolkit.gitlab"
+          vars:
+            gitlab_is_primary: true
+            # Leave gitlab_release empty so the install task stays an
+            # unversioned no-op and no package-manager specific release
+            # string (e.g. "ce.0" vs. "ce.0.el9") has to be derived.
+            gitlab_version: "{{ __test_gitlab_version }}"
+
+        - name: "Assert that the edition suffix was stripped before the comparison"
+          ansible.builtin.assert:
+            that:
+              - "__gitlab_installed_version == __test_gitlab_version"
+
+        - name: "Assert that the background migrations wait task was skipped for an equal version"
+          ansible.builtin.assert:
+            that:
+              - "remaining is skipped"
+      always:
+        - name: "Restore the original VERSION file"
+          become: true
+          ansible.builtin.copy:
+            content: "{{ __test_version_file['content'] | b64decode }}"
+            dest: "/var/opt/gitlab/gitlab-rails/VERSION"
+            owner: "root"
+            group: "root"
+            mode: "0644"
