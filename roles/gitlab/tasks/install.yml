@@ -26,7 +26,7 @@
         suites: "{{ ansible_facts.distribution_release | lower }}"
         components: "main"
         signed_by: "{{ gitlab_gpg_key_url }}"
-        architectures: "amd64"
+        architectures: "{{ {'x86_64': 'amd64', 'aarch64': 'arm64'}.get(ansible_facts.architecture, omit) }}"
         state: "present"
         mode: "0644"
         enabled: true
