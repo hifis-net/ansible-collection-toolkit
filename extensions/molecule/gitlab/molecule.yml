@@ -74,6 +74,7 @@ scenario:
     - "check"
     - "converge"
     - "idempotence"
+    - "side_effect"
     - "check"
     - "verify"
     - "destroy"
