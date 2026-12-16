@@ -1,5 +1,23 @@
 # Changelog
 
+## [v7.3.1](https://github.com/hifis-net/ansible-collection-toolkit/tree/v7.3.1) (2026-12-16)
+
+[Full Changelog](https://github.com/hifis-net/ansible-collection-toolkit/compare/v7.3.0...v7.3.1)
+
+**Implemented enhancements:**
+
+- gitlab: map host architecture to APT architecture [\#713](https://github.com/hifis-net/ansible-collection-toolkit/pull/713) [[gitlab](https://github.com/hifis-net/ansible-collection-toolkit/labels/gitlab)] ([Normo](https://github.com/Normo))
+
+**Fixed bugs:**
+
+- fix\(gitlab\): strip edition suffix before version comparison [\#709](https://github.com/hifis-net/ansible-collection-toolkit/pull/709) [[gitlab](https://github.com/hifis-net/ansible-collection-toolkit/labels/gitlab)] ([Martijnhofstra](https://github.com/Martijnhofstra))
+
+**Merged pull requests:**
+
+- gitlab: add regression test for edition suffix in version comparison [\#712](https://github.com/hifis-net/ansible-collection-toolkit/pull/712) [[gitlab](https://github.com/hifis-net/ansible-collection-toolkit/labels/gitlab)] ([Normo](https://github.com/Normo))
+- build\(deps\): bump artis3n/ansible\_galaxy\_collection from 3.0.0 to 3.1.0 [\#711](https://github.com/hifis-net/ansible-collection-toolkit/pull/711) ([dependabot[bot]](https://github.com/apps/dependabot))
+- molecule: move scenarios to extensions/molecule [\#710](https://github.com/hifis-net/ansible-collection-toolkit/pull/710) [[unattended_upgrades](https://github.com/hifis-net/ansible-collection-toolkit/labels/unattended_upgrades)] [[zammad](https://github.com/hifis-net/ansible-collection-toolkit/labels/zammad)] [[ssh_keys](https://github.com/hifis-net/ansible-collection-toolkit/labels/ssh_keys)] [[gitlab_runner](https://github.com/hifis-net/ansible-collection-toolkit/labels/gitlab_runner)] [[keepalived](https://github.com/hifis-net/ansible-collection-toolkit/labels/keepalived)] [[haproxy](https://github.com/hifis-net/ansible-collection-toolkit/labels/haproxy)] [[netplan](https://github.com/hifis-net/ansible-collection-toolkit/labels/netplan)] [[redis](https://github.com/hifis-net/ansible-collection-toolkit/labels/redis)] [[gitlab](https://github.com/hifis-net/ansible-collection-toolkit/labels/gitlab)] [[docker_compose](https://github.com/hifis-net/ansible-collection-toolkit/labels/docker_compose)] ([Normo](https://github.com/Normo))
+
 ## [v7.3.0](https://github.com/hifis-net/ansible-collection-toolkit/tree/v7.3.0) (2026-12-11)
 
 [Full Changelog](https://github.com/hifis-net/ansible-collection-toolkit/compare/v7.2.0...v7.3.0)
