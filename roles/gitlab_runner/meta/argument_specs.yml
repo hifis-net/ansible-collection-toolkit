@@ -138,14 +138,14 @@ argument_specs:
           - "The URL the docker-machine binary is downloaded from."
           - "Only used when at least one runner uses the 'docker+machine' executor."
         type: "str"
-        default: "https://gitlab.com/gitlab-org/ci-cd/docker-machine/-/releases/v0.16.2-gitlab.25/downloads/docker-machine-Linux-{{ ansible_facts.architecture }}"
+        default: "https://gitlab.com/gitlab-org/ci-cd/docker-machine/-/releases/v0.16.2-gitlab.72/downloads/docker-machine-Linux-{{ ansible_facts.architecture }}"
         required: false
       gitlab_runner_docker_machine_binary_checksum:
         description:
           - "The checksum of the downloaded docker-machine binary."
           - "This must correspond to the file downloaded via gitlab_runner_docker_machine_binary_url."
         type: "str"
-        default: "sha256:04cc18c8f6ee0d71614064fa81116f20f3a37af53eeebf19bfb832ab9c46d3a0"
+        default: "sha256:e574b5971cf4e5e80ad4f91f11f8bc4d54cf8d8ce5146afdf2964d4acb1d2b4c"
         required: false
 
       gitlab_runner_transpiler_binary_url:

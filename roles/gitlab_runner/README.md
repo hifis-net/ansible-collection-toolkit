@@ -92,13 +92,13 @@ Do not display sensitive changes in diffs by default.
 ### Docker-machine variables
 
 ```yaml
-gitlab_runner_docker_machine_binary_url: "https://gitlab.com/gitlab-org/ci-cd/docker-machine/-/releases/v0.16.2-gitlab.25/downloads/docker-machine-Linux-{{ ansible_facts.architecture }}"
+gitlab_runner_docker_machine_binary_url: "https://gitlab.com/gitlab-org/ci-cd/docker-machine/-/releases/v0.16.2-gitlab.72/downloads/docker-machine-Linux-{{ ansible_facts.architecture }}"
 ```
 
 The URL where to download the docker-machine binary file from.
 
 ```yaml
-gitlab_runner_docker_machine_binary_checksum: "sha256:04cc18c8f6ee0d71614064fa81116f20f3a37af53eeebf19bfb832ab9c46d3a0"
+gitlab_runner_docker_machine_binary_checksum: "sha256:e574b5971cf4e5e80ad4f91f11f8bc4d54cf8d8ce5146afdf2964d4acb1d2b4c"
 ```
 
 The checksum of the downloaded docker-machine binary. This must correspond to the file downloaded via the
