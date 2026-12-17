@@ -107,13 +107,13 @@ The checksum of the downloaded docker-machine binary. This must correspond to th
 ### Flatcar Linux configuration
 
 ```yaml
-gitlab_runner_transpiler_binary_url: "https://github.com/coreos/butane/releases/download/v0.29.0/butane-{{ ansible_facts.architecture }}-unknown-linux-gnu"
+gitlab_runner_transpiler_binary_url: "https://github.com/coreos/ignition/releases/download/v2.28.0/butane-{{ ansible_facts.architecture }}-unknown-linux-gnu"
 ```
 
 The URL to the configuration transpiler binary that shall be used.
 
 ```yaml
-gitlab_runner_transpiler_binary_checksum: "sha256:53a20d820fbaa7fda4f1afd1814974badc8e448db4c151d3f1ba005dc29bc4c9"
+gitlab_runner_transpiler_binary_checksum: "sha256:5540b1673ff67fd00ad3974dea666ef0f104ffd761b6670e8ca1bb9edad22b2c"
 ```
 
 The checksum of the download transpiler binary. This must correspond to the file
