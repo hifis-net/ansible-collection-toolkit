@@ -59,6 +59,7 @@ argument_specs:
         elements: "str"
         default:
           - "build-essential"
+          - "ca-certificates"
           - "curl"
           - "gcc"
           - "libssl-dev"

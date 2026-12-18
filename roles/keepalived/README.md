@@ -72,6 +72,7 @@ List of Keepalived dependencies to be installed:
 ```yaml
 keepalived_dependencies:
   - 'build-essential'
+  - 'ca-certificates'
   - 'curl'
   - 'gcc'
   - 'libssl-dev'

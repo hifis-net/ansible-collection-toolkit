@@ -12,6 +12,7 @@ keepalived_download_url: "https://www.keepalived.org/software/keepalived-{{ keep
 # List of dependencies of Keepalived
 keepalived_dependencies:
   - "build-essential"
+  - "ca-certificates"
   - "curl"
   - "gcc"
   - "libssl-dev"
