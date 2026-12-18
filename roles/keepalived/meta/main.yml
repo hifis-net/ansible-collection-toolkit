@@ -23,6 +23,9 @@ galaxy_info:
         - "jammy"
         - "noble"
         - "resolute"
+    - name: "Debian"
+      versions:
+        - "trixie"
 
   galaxy_tags:
     - "keepalived"
