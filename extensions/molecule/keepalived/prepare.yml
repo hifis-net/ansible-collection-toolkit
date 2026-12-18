@@ -11,9 +11,10 @@
     - name: "Install dependencies"
       ansible.builtin.apt:
         name:
-          - "sudo"      # for `become` privilege escalation
-          - "iproute2"  # for gathering network facts
-          - "psmisc"    # provides `killall` command
+          - "sudo"              # for `become` privilege escalation
+          - "iproute2"          # for gathering network facts
+          - "psmisc"            # provides `killall` command
+          - "ca-certificates"   # for downloading the Keepalived archive
         state: "present"
         update_cache: true
 

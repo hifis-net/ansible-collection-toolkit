@@ -47,6 +47,7 @@ jobs:
           - "ghcr.io/hifis-net/ubuntu-systemd:22.04"
           - "ghcr.io/hifis-net/ubuntu-systemd:24.04"
           - "ghcr.io/hifis-net/ubuntu-systemd:26.04"
+          - "ghcr.io/hifis-net/debian-systemd:13"
 
     steps:
       - name: "Check out the codebase."

@@ -16,6 +16,7 @@ Currently [supported platforms](meta/main.yml) are:
 - Ubuntu 22.04 LTS
 - Ubuntu 24.04 LTS
 - Ubuntu 26.04 LTS
+- Debian 13 (Trixie)
 
 ## Requirements
 
@@ -71,6 +72,7 @@ List of Keepalived dependencies to be installed:
 ```yaml
 keepalived_dependencies:
   - 'build-essential'
+  - 'ca-certificates'
   - 'curl'
   - 'gcc'
   - 'libssl-dev'
