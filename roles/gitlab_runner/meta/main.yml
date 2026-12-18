@@ -22,6 +22,7 @@ galaxy_info:
     - name: "Debian"
       versions:
         - "bookworm"
+        - "trixie"
 
   galaxy_tags:
     - "gitlab"
