@@ -66,7 +66,6 @@ argument_specs:
         type: "list"
         elements: "str"
         default:
-          - "software-properties-common"
           - "python3-cryptography"
           - "python3-openssl"
         required: false

@@ -186,7 +186,8 @@ List of HAProxy dependencies to be installed:
 
 ```yaml
 haproxy_dependencies:
-  - 'software-properties-common'
+  - 'python3-cryptography'
+  - 'python3-openssl'
 ```
 
 #### HAProxy binary name
