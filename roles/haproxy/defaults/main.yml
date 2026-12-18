@@ -52,7 +52,7 @@ haproxy_user: "haproxy"
 haproxy_group: "haproxy"
 # HAProxy dependencies to be installed
 haproxy_dependencies:
-  - "software-properties-common"
+  - "ca-certificates"
   - "python3-cryptography"
   - "python3-openssl"
 # Number of processors used by HAProxy
